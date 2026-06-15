@@ -1,0 +1,277 @@
+RELATÓRIO DO PROJETO: PLATAFORMA DE PARTICIPAÇÃO DEMOCRÁTICA ESTUDANTIL
+1. Introdução
+O presente projeto tem como objetivo desenvolver uma plataforma digital voltada para a participação democrática dos estudantes no ambiente escolar. A proposta busca unir tecnologia, cidadania e inclusão social, permitindo que os alunos possam participar de votações, apresentar propostas, discutir melhorias para a escola e relatar problemas de forma organizada e acessível.
+
+O sistema foi pensado para aproximar os estudantes das decisões escolares, incentivando o protagonismo juvenil e mostrando como a tecnologia pode contribuir para uma convivência mais participativa, democrática e acolhedora.
+
+2. Objetivo Geral
+Desenvolver uma plataforma digital interativa que incentive a participação dos estudantes nas decisões escolares e promova um ambiente de apoio e comunicação eficiente por meio da tecnologia.
+
+3. Objetivos Específicos
+Criar um sistema de votação escolar digital;
+
+Incentivar a participação dos alunos em decisões coletivas;
+
+Permitir a criação e divulgação de propostas estudantis;
+
+Desenvolver ferramentas de denúncia e comunicação ágil (Chatbot e Notificações);
+
+Promover acessibilidade digital e conforto visual;
+
+Oferecer um espaço seguro para apoio emocional e bem-estar;
+
+Demonstrar a importância da tecnologia na convivência democrática.
+
+4. Descrição do Projeto
+O projeto consiste em um sistema web que simula um ambiente democrático dentro da escola. A plataforma possui diferentes funcionalidades voltadas para organização, interação, suporte emocional e participação estudantil.
+
+O sistema foi desenvolvido pensando em praticidade, acessibilidade e participação coletiva, permitindo que os alunos interajam com a escola de forma mais ativa e sintam-se amparados pelas ferramentas institucionais.
+
+5. Funcionalidades do Sistema
+5.1 Sistema de votação digital
+O sistema possui uma urna digital que permite aos alunos votarem de forma segura e organizada.
+
+Funções: Login dos estudantes, votação única por matrícula, confirmação do voto, tempo limite para votação, apuração automática, resultado em tempo real e gráficos de porcentagem dos votos.
+
+5.2 Área de propostas estudantis
+Cada chapa ou grupo pode cadastrar propostas para melhoria da escola.
+
+Ações dos alunos: Curtir propostas, comentar e votar nas ideias mais importantes (ex: melhorias na quadra, eventos culturais, etc.).
+
+5.3 Fórum estudantil
+O sistema possui um espaço de discussão onde os alunos podem debater problemas e sugestões relacionadas à escola.
+
+O fórum possui: Comentários, respostas, moderação e sistema de denúncias de mensagens.
+
+5.4 Sistema de denúncias anônimas
+Uma área dedicada onde os alunos podem relatar problemas (bullying, discriminação, infraestrutura) sem se identificar, garantindo total anonimato e segurança.
+
+5.5 Área de Bem-Estar
+Um módulo focado na saúde mental do estudante.
+
+Recursos: Cartilhas de apoio emocional, dicas de saúde mental e um canal de contato direto e sigiloso com o psicólogo ou orientador educacional da escola.
+
+5.6 Chatbot Escolar
+Uma inteligência artificial ou bot de respostas automáticas programado para tirar dúvidas frequentes dos alunos a qualquer hora do dia.
+
+Exemplos de respostas: Horários de aulas, calendário letivo, datas de provas e regras da escola.
+
+5.7 Sistema de Notificações
+Uma ferramenta de comunicação ativa para manter os alunos engajados.
+
+Funções: Disparo de alertas automáticos via e-mail ou SMS para avisar sobre novas votações abertas, novas propostas cadastradas e respostas recebidas no fórum.
+
+5.8 Sistema de acessibilidade e Modo Escuro
+Para garantir inclusão digital e conforto visual, o sistema conta com ferramentas dedicadas.
+
+Recursos: Aumento de fonte, alto contraste, leitura em voz, integração com VLibras e Modo Escuro (personalização da interface visual para maior conforto durante o uso noturno).
+
+5.9 Dashboard administrativo
+O painel administrativo apresenta dados estatísticos do sistema em tempo real, como número de votos, participação por turma, propostas mais apoiadas e denúncias.
+
+5.10 Versão mobile
+O sistema foi desenvolvido para funcionar também em celulares. Visitantes e alunos poderão acessar o sistema rapidamente através de QR Code espalhados pela escola.
+
+6. Tecnologias Utilizadas
+Linguagens do Front-end e Back-end: HTML, CSS, JavaScript e PHP.
+
+Banco de dados: MySQL.
+
+Arquitetura utilizada: Padrão MVCD (Model, View, Controller e DAO), garantindo organização do código, manutenção facilitada e separação das responsabilidades:
+
+Model: Estrutura dos dados.
+
+View: Interface visual (telas).
+
+Controller: Regras de negócio e comunicação.
+
+DAO: Acesso e manipulação no banco de dados.
+
+7. Importância Social do Projeto
+O projeto busca mostrar como a tecnologia pode melhorar a participação democrática no ambiente escolar. O sistema:
+
+Incentiva o protagonismo estudantil;
+
+Fortalece a comunicação entre alunos e escola;
+
+Promove inclusão digital e acessibilidade;
+
+Acolhe o aluno através do apoio ao bem-estar emocional;
+
+Ajuda no combate direto ao bullying.
+
+8. Resultados Esperados
+Maior participação dos estudantes nas decisões;
+
+Comunicação escolar instantânea e automatizada;
+
+Aumento do engajamento dos alunos;
+
+Suporte psicológico mais acessível e discreto;
+
+Utilização consciente e cidadã da tecnologia.
+
+9. Conclusão
+O projeto demonstra que a tecnologia pode ser utilizada como ferramenta de transformação social, acolhimento e participação democrática. Através do sistema, os estudantes podem expressar opiniões, tirar dúvidas, cuidar da saúde mental e colaborar para melhorias dentro da escola. Dessa forma, o projeto une inovação, cidadania e inclusão em uma única plataforma digital.
+
+10. Sugestões de Melhorias Futuras
+Embora o sistema já seja bastante completo, futuras atualizações poderão incluir:
+
+Segurança e Privacidade: Autenticação de dois fatores no login e adequação estrita à LGPD.
+
+Exportação de Relatórios: Possibilidade de a diretoria exportar resultados (votações, estatísticas) em PDF ou Excel.
+
+Gamificação: Sistema de conquistas, medalhas digitais e ranking de participação estudantil por turma para incentivar o uso da plataforma.
+
+Mapa digital da escola: Interface onde o aluno pode clicar em um mapa interativo da escola para apontar problemas estruturais exatos.
+
+11. Estrutura de Pastas do Projeto (Padrão MVCD)
+A estrutura foi atualizada para comportar os arquivos de notificações, chatbot, bem-estar e modo escuro.
+/projeto-eleicao-escolar
+│
+├── /assets                 # Arquivos estáticos (Front-end)
+│   ├── /css                # Estilos da página (style.css, acessibilidade.css, dark_mode.css)
+│   ├── /js                 # Scripts (validacoes.js, chatbot.js, libras.js)
+│   └── /img                # Imagens, cartilhas_bem_estar e ícones
+│
+├── /config                 # Configurações gerais
+│   └── conexao.php         # Arquivo de conexão com o banco de dados MySQL
+│
+├── /controllers            # Controladores (Regras de negócio e rotas)
+│   ├── UsuarioController.php
+│   ├── VotacaoController.php
+│   ├── PropostaController.php
+│   ├── DenunciaController.php
+│   ├── NotificacaoController.php
+│   └── BemEstarController.php
+│
+├── /dao                    # Data Access Object (Comandos SQL)
+│   ├── UsuarioDAO.php
+│   ├── VotacaoDAO.php
+│   ├── PropostaDAO.php
+│   ├── DenunciaDAO.php
+│   ├── NotificacaoDAO.php
+│   └── BemEstarDAO.php
+│
+├── /models                 # Estruturas dos objetos
+│   ├── Usuario.php
+│   ├── Chapa.php
+│   ├── Proposta.php
+│   ├── Denuncia.php
+│   ├── Notificacao.php
+│   └── MensagemApoio.php
+│
+├── /views                  # Interfaces gráficas (Telas em HTML/PHP)
+│   ├── /layouts
+│   │	  ├── header.php
+│   │    └── footer.php
+│   ├── /admin              # Telas restritas da gestão/diretoria
+│   │   ├── dashboard.php
+│   │   └── caixa_psicologia.php # Tela restrita do orientador/psicólogo
+│   ├── login.php           # Tela de acesso
+│   ├── urna.php            # Tela de votação
+│   ├── propostas.php       # Tela do fórum e ideias
+│   ├── denuncia.php        # Formulário de denúncia anônima
+│   └── bem_estar.php       # Tela com cartilhas e contato sigiloso
+│
+└── index.php               # Página inicial (Contendo o widget do Chatbot)
+
+12. Modelagem do Banco de Dados (MySQL)
+O banco foi atualizado para suportar o modo escuro nas preferências do usuário, salvar e-mails/telefones para as notificações, e criar tabelas exclusivas para o sistema de notificações e contatos de bem-estar.
+CREATE DATABASE IF NOT EXISTS eleicao_escolar;
+USE eleicao_escolar;
+
+-- Tabela de Usuários (Alunos e Administradores)
+CREATE TABLE usuarios (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    matricula VARCHAR(50) UNIQUE NOT NULL,
+    nome VARCHAR(100) NOT NULL,
+    email VARCHAR(150), -- Adicionado para notificações
+    telefone VARCHAR(20), -- Adicionado para notificações SMS
+    senha VARCHAR(100) NOT NULL, -- Senha em texto limpo conforme requisito
+    turma VARCHAR(20),
+    tipo ENUM('aluno', 'admin', 'psicologo') DEFAULT 'aluno',
+    modo_escuro BOOLEAN DEFAULT FALSE, -- Salva a preferência de interface do aluno
+    status_voto BOOLEAN DEFAULT FALSE 
+);
+
+-- Tabela de Chapas ou Candidatos
+CREATE TABLE chapas (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(100) NOT NULL,
+    numero INT UNIQUE NOT NULL,
+    descricao TEXT,
+    foto VARCHAR(255)
+);
+
+-- Tabela do Sistema de Votação (Urna Digital)
+CREATE TABLE votos (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    chapa_id INT NOT NULL,
+    data_hora DATETIME DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (chapa_id) REFERENCES chapas(id) ON DELETE CASCADE
+    -- ID do aluno NÃO é salvo para garantir o sigilo do voto
+);
+
+-- Tabela de Propostas Estudantis
+CREATE TABLE propostas (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    aluno_id INT NOT NULL,
+    titulo VARCHAR(150) NOT NULL,
+    descricao TEXT NOT NULL,
+    curtidas INT DEFAULT 0,
+    data_criacao DATETIME DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (aluno_id) REFERENCES usuarios(id)
+);
+
+-- Tabela do Fórum (Tópicos e Respostas)
+CREATE TABLE forum_topicos (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    aluno_id INT NOT NULL,
+    titulo VARCHAR(150) NOT NULL,
+    mensagem TEXT NOT NULL,
+    data_criacao DATETIME DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (aluno_id) REFERENCES usuarios(id)
+);
+
+CREATE TABLE forum_respostas (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    topico_id INT NOT NULL,
+    aluno_id INT NOT NULL,
+    resposta TEXT NOT NULL,
+    data_resposta DATETIME DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (topico_id) REFERENCES forum_topicos(id) ON DELETE CASCADE,
+    FOREIGN KEY (aluno_id) REFERENCES usuarios(id)
+);
+
+-- Tabela de Denúncias Anônimas
+CREATE TABLE denuncias (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    tipo ENUM('Bullying', 'Infraestrutura', 'Violência', 'Outros') NOT NULL,
+    descricao TEXT NOT NULL,
+    data_denuncia DATETIME DEFAULT CURRENT_TIMESTAMP,
+    status ENUM('Pendente', 'Em Análise', 'Resolvido') DEFAULT 'Pendente'
+    -- ID do aluno NÃO é salvo para garantir o anonimato
+);
+
+-- Tabela de Notificações (E-mail, SMS ou Alertas no Sistema)
+CREATE TABLE notificacoes (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    usuario_id INT NOT NULL,
+    titulo VARCHAR(100) NOT NULL,
+    mensagem TEXT NOT NULL,
+    lida BOOLEAN DEFAULT FALSE,
+    data_envio DATETIME DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (usuario_id) REFERENCES usuarios(id) ON DELETE CASCADE
+);
+
+-- Tabela de Contato de Bem-Estar (Sigiloso)
+CREATE TABLE mensagens_apoio (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    aluno_id INT NOT NULL,
+    mensagem TEXT NOT NULL,
+    data_envio DATETIME DEFAULT CURRENT_TIMESTAMP,
+    status ENUM('Não Lido', 'Em Acompanhamento', 'Concluído') DEFAULT 'Não Lido',
+    FOREIGN KEY (aluno_id) REFERENCES usuarios(id) ON DELETE CASCADE
+    -- O acesso a esta tabela deve ser restrito ao tipo de usuário 'psicologo' ou 'admin'
+);

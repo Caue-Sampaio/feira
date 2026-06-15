@@ -1,0 +1,220 @@
+/* =============================================
+   HEADER.CSS - Estilos do cabeçalho e navegação
+   ============================================= */
+
+.container-header {
+    width: 100%;
+    padding: 0 5%;
+    max-width: 1600px;
+    margin: auto;
+}
+
+header {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 92%;
+    max-width: 1400px;
+    z-index: 1000;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(18px);
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+}
+
+nav {
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+}
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: var(--green-primary);
+    font-weight: 700;
+    line-height: 1.1;
+    font-size: 1.5rem;
+}
+
+.logo-tagline {
+    font-size: 0.75rem;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    list-style: none;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #465564;
+    font-weight: 500;
+    position: relative;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    width: 0;
+    height: 2px;
+    background: #008241;
+    transition: 0.3s;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.btn-nav {
+    background: #008241;
+    color: #fff;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 12px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-nav:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0, 130, 65, 0.25);
+}
+
+.hamburger {
+    display: none;
+    cursor: pointer;
+    flex-direction: column;
+    gap: 5px;
+    z-index: 1001;
+    padding: 10px;
+}
+
+.hamburger .bar {
+    width: 25px;
+    height: 3px;
+    background-color: var(--green-primary);
+    transition: var(--transition);
+    border-radius: 3px;
+    display: block;
+}
+
+/* Responsividade do header (até 900px) */
+/* Responsividade do header (até 900px) */
+@media (max-width: 900px) {
+    header {
+        width: 92%; /* Dá um respiro lateral */
+        top: 15px;
+        border-radius: 16px;
+    }
+    
+    nav {
+        height: 70px;
+        padding: 0 20px;
+    }
+    
+    .logo {
+        font-size: 1.1rem;
+    }
+    
+    .logo-tagline {
+        font-size: 0.65rem;
+    }
+    
+    .hamburger {
+        display: flex;
+    }
+    
+    .nav-menu {
+        position: absolute;
+        top: calc(100% + 12px); /* Descola o menu do header, criando um card flutuante */
+        left: 0;
+        width: 100%;
+        background: #ffffff;
+        border-radius: 16px;
+        border: 1px solid rgba(0, 0, 0, 0.08); /* Borda sutil */
+        display: flex;
+        flex-direction: column;
+        align-items: stretch; /* Faz os itens ocuparem 100% da largura */
+        gap: 0; /* Removemos o gap para usar padding e bordas */
+        padding: 10px 0;
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+        
+        /* Animação */
+        transform-origin: top;
+        transform: scaleY(0);
+        opacity: 0;
+        visibility: hidden;
+        transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), opacity 0.25s ease, visibility 0.35s;
+    }
+    
+    .nav-menu.active {
+        transform: scaleY(1);
+        opacity: 1;
+        visibility: visible;
+    }
+    
+    /* Configuração individual de cada item da lista */
+    .nav-menu li {
+        width: 100%;
+    }
+    
+    .nav-link {
+        font-size: 1.05rem;
+        padding: 16px 25px; /* Aumenta a área de clique */
+        width: 100%;
+        text-align: left; /* Alinhamento à esquerda fica mais legível no mobile */
+        display: flex;
+        justify-content: space-between;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.06); /* LINHA DE SEPARAÇÃO */
+    }
+    
+    /* Remove a linha de separação do último link (antes do botão) */
+    .nav-menu li:nth-last-child(2) .nav-link {
+        border-bottom: none;
+    }
+
+    /* Oculta a barrinha verde de hover do desktop no mobile */
+    .nav-link::after {
+        display: none; 
+    }
+    
+    /* Feedback visual ao tocar no link */
+    .nav-link:active {
+        background: #f7f9f8;
+    }
+    
+    /* Estilo específico para o item que contém o botão */
+    .nav-menu li:last-child {
+        padding: 15px 25px;
+        margin-top: 5px;
+    }
+    
+    .btn-nav {
+        width: 100%;
+        display: block;
+        text-align: center;
+        border-radius: 10px;
+        padding: 14px;
+    }
+    
+    /* Animação do Hamburger */
+    .hamburger.active .bar:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+    .hamburger.active .bar:nth-child(2) {
+        opacity: 0;
+    }
+    .hamburger.active .bar:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+}
